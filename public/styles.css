@@ -1,0 +1,5 @@
+body { font-family: system-ui, -apple-system, Roboto, 'Segoe UI', Arial; max-width: 900px; margin: 24px auto; padding: 0 16px; }
+header { margin-bottom: 20px; }
+section { border: 1px solid #eee; padding: 12px; margin-bottom: 12px; border-radius: 6px; }
+#offer-list > .offer, #user-list > .user, #request-list > .request { padding: 8px; border-bottom: 1px dashed #ddd; }
+button { margin-top: 6px; }
